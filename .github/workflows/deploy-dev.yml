@@ -6,7 +6,7 @@ on:
       - dev
 
 env:
-  AWS_REGION: ap-south-1
+  AWS_REGION: ap-southeast-2
   ECR_REPOSITORY: my-backend-api
   ECS_SERVICE: my-backend-dev
   ECS_CLUSTER: default   # Replace with the cluster name Express Mode created
