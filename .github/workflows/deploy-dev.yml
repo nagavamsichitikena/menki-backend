@@ -36,9 +36,9 @@ jobs:
           docker build -t $ECR_REGISTRY/$ECR_REPOSITORY:latest .
           docker push $ECR_REGISTRY/$ECR_REPOSITORY:latest
 
-      # - name: Force new ECS deployment
-      #   run: |
-      #     aws ecs update-service \
-      #       --cluster ${{ env.ECS_CLUSTER }} \
-      #       --service ${{ env.ECS_SERVICE }} \
-      #       --force-new-deployment
+      - name: Force new ECS deployment
+        run: |
+          aws ecs update-service \
+            --cluster ${{ env.ECS_CLUSTER }} \
+            --service ${{ env.ECS_SERVICE }} \
+            --force-new-deployment
